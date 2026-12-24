@@ -1,0 +1,2 @@
+5e04a22b052bc84524c5d276e8cb0921ca85b83237d77277628724cfe10fb83428fe8299fb2672ec555d96aa185c9fca7b7fe9b3a42de8672d5baec8b9857803
+commander 0.9.1 79479296 a9a750878b2b20407864468af60e3c2f58f6438c85ba35b7be45624eaeee5daf https://github.com/aquinas22/downloads/releases/download/commander-v0.9.1/ScholastiCommander-0.9.1.exe
