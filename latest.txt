@@ -1,3 +1,4 @@
-087704d02e9d62f160530c6b33e441b65d35401225961fca878ef54a5b88725864d933d462da604d727ff1f012355afbe9e883e5ec363272f56af43d9e7fc30b
+988b8e0e47b88e8010d4a4f69b933984b430288da21b0056a11e9a809cc474b80c8e1720e12c2d0d08541bcb813074f4de44987d168187e98484b7c8148d5902
 commander 0.9.1 79479296 a9a750878b2b20407864468af60e3c2f58f6438c85ba35b7be45624eaeee5daf https://github.com/aquinas22/downloads/releases/download/commander-v0.9.1/ScholastiCommander-0.9.1.exe
+pictura 0.3.4 9350144 7902bf4f77e0ad1230cc16f499003f7f8e13acff4838a67c8a9b50075a2a15b3 https://github.com/aquinas22/downloads/releases/download/pictura-v0.3.4/Pictura-0.3.4.exe
 scholastty 0.3.3 33784832 6a4219a749414764a453fb1918c3ff3c0390b4a06c6892f44d5433ce1a520cdf https://github.com/aquinas22/downloads/releases/download/scholastty-v0.3.3/ScholasTTY-0.3.3.exe
