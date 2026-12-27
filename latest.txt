@@ -1,5 +1,5 @@
-a58bf9f9b7b77ee2d7cdb58aae51d7a2063db6b7ba63b49a7355df0cc08db8d4d15d62e1fd34ed3925363483fbf270e351cd6eb0bb8b0d172353e8949c050200
+3e6756dd890f021f8d5422134062df2a9670ff2e78a8a677fb43786eeabe6eb3e3b8035500cdab2a3878f69b04a77b204748227c55dcdd623203e391d7464302
 commander 0.9.3 79560704 25b1505a0cad845487b2cdce91d35f07ff8cf11f83e1306451b89d2705b2f09b https://github.com/aquinas22/downloads/releases/download/commander-v0.9.3/ScholastiCommander-0.9.3.exe
-pictura 0.3.4 9350144 7902bf4f77e0ad1230cc16f499003f7f8e13acff4838a67c8a9b50075a2a15b3 https://github.com/aquinas22/downloads/releases/download/pictura-v0.3.4/Pictura-0.3.4.exe
+pictura 0.4.0 9365504 0dbe8953842bfaff58090195d69b3ee024aef4c7a7700a32c0d81e479a737e40 https://github.com/aquinas22/downloads/releases/download/pictura-v0.4.0/Pictura-0.4.0.exe
 rustytask 0.5.0 16504320 d9f7a1527e6a399bd395b7b33a4fd6c695450897c19b2d044465c6c5a0f9398b https://github.com/aquinas22/downloads/releases/download/rustytask-v0.5.0/Rustytask-0.5.0.exe
 scholastty 0.3.3 33784832 6a4219a749414764a453fb1918c3ff3c0390b4a06c6892f44d5433ce1a520cdf https://github.com/aquinas22/downloads/releases/download/scholastty-v0.3.3/ScholasTTY-0.3.3.exe
